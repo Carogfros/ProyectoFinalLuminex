@@ -122,6 +122,6 @@ El proyecto se encuentra desplegado en Netlify y puede visualizarse desde cualqu
 
 ## Autor
 
-Carolina G.
+Carolina Goldaracena
 
 Proyecto Final - Desarrollo Web
