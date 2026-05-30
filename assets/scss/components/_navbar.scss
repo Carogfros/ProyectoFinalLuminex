@@ -1,0 +1,40 @@
+.navbar {
+  padding: 20px 0;
+  transition: $transition;
+
+  .navbar-brand {
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+  }
+
+  .nav-link {
+    margin-left: 20px;
+    transition: $transition;
+    position: relative;
+
+    &:hover,
+    &.active {
+      color: $primary-color !important;
+    }
+
+    &.active::after {
+      content: "";
+      position: absolute;
+      bottom: -4px;
+      left: 20px;
+      right: 0;
+      height: 2px;
+      background-color: $primary-color;
+    }
+  }
+}
+
+.custom-navbar {
+  background-color: $secondary-color;
+  z-index: 1030;
+
+  &--scrolled {
+    padding: 12px 0;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  }
+}

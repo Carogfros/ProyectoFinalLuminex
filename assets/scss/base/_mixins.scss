@@ -1,0 +1,48 @@
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin card-shadow($hover: false) {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+
+  @if $hover {
+    &:hover {
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    }
+  }
+}
+
+@mixin respond-to($breakpoint) {
+  @if $breakpoint == tablet {
+    @media (max-width: 992px) {
+      @content;
+    }
+  } @else if $breakpoint == mobile {
+    @media (max-width: 768px) {
+      @content;
+    }
+  }
+}
+
+@mixin section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: $secondary-color;
+  margin-bottom: 1rem;
+}
+
+@mixin btn-style($bg: $primary-color) {
+  padding: 12px 24px;
+  border-radius: 10px;
+  border: none;
+  background-color: $bg;
+  color: $white;
+  transition: $transition;
+
+  &:hover {
+    transform: scale(1.05);
+    background-color: darken($bg, 8%);
+  }
+}

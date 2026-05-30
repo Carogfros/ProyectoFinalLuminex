@@ -1,0 +1,21 @@
+.page-header {
+  @include flex-center;
+  flex-direction: column;
+  text-align: center;
+  padding: 140px 20px 60px;
+  background: linear-gradient(135deg, $secondary-color 0%, darken($primary-color, 15%) 100%);
+  color: $white;
+
+  h1 {
+    color: $white;
+    font-size: 2.75rem;
+    margin-bottom: 0.75rem;
+  }
+
+  p {
+    color: rgba($white, 0.85);
+    font-size: 1.125rem;
+    max-width: 600px;
+    margin-bottom: 0;
+  }
+}

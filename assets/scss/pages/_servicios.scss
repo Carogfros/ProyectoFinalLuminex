@@ -1,0 +1,59 @@
+.service-detail-card {
+  @include card-shadow(true);
+  background-color: $white;
+  border-radius: 15px;
+  padding: 35px;
+  height: 100%;
+  transition: $transition;
+  border-left: 4px solid $primary-color;
+
+  &:hover {
+    transform: translateY(-8px);
+  }
+
+  .service-icon {
+    font-size: 2rem;
+    color: $primary-color;
+    margin-bottom: 1rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+    margin-bottom: 0.75rem;
+  }
+
+  ul {
+    list-style: disc;
+    padding-left: 1.25rem;
+    margin-top: 1rem;
+
+    li {
+      margin-bottom: 0.5rem;
+      color: lighten($text-color, 5%);
+    }
+  }
+}
+
+.process-steps {
+  counter-reset: step;
+
+  .process-step {
+    @include flex-center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    text-align: left;
+
+    &::before {
+      counter-increment: step;
+      content: counter(step);
+      @include flex-center;
+      min-width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background-color: $primary-color;
+      color: $white;
+      font-weight: 700;
+      font-size: 1.25rem;
+    }
+  }
+}

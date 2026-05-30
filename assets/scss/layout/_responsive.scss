@@ -1,0 +1,37 @@
+@include respond-to(mobile) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .service-card,
+  .service-detail-card,
+  .project-card {
+    margin-bottom: 20px;
+  }
+
+  .page-header h1 {
+    font-size: 2rem;
+  }
+
+  .contact-form {
+    padding: 24px;
+  }
+
+  .stats-row {
+    gap: 1rem;
+
+    .stat-item strong {
+      font-size: 2rem;
+    }
+  }
+}
+
+@include respond-to(tablet) {
+  .hero h1 {
+    font-size: 3rem;
+  }
+}

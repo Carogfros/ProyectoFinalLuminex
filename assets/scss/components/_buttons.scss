@@ -1,0 +1,18 @@
+.btn-base {
+  @include btn-style;
+}
+
+.custom-btn {
+  @extend .btn-base;
+}
+
+.btn-outline-custom {
+  @include btn-style(transparent);
+  border: 2px solid $white;
+  background-color: transparent;
+
+  &:hover {
+    background-color: $white;
+    color: $secondary-color;
+  }
+}
