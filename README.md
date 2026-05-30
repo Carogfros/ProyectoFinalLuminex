@@ -1,52 +1,127 @@
 # Luminex Studio
 
-Sitio web institucional estático desarrollado con **HTML5**, **SASS** y **Bootstrap 5**.
+Sitio web institucional desarrollado como proyecto final del curso de Desarrollo Web.
 
-## Estructura del proyecto
+Luminex Studio es una agencia creativa ficticia orientada a brindar servicios de diseño web, branding y soluciones digitales. El objetivo del proyecto fue desarrollar un sitio moderno, responsive y optimizado para ofrecer una experiencia de navegación clara y profesional.
 
-```
+## Demo Online
+
+https://luminex-studio-carolinag.netlify.app/
+
+---
+
+## Tecnologías Utilizadas
+
+- HTML5
+- SASS (SCSS)
+- Bootstrap 5.3
+- JavaScript Vanilla
+- AOS (Animate On Scroll)
+- Git y GitHub
+- Netlify
+
+---
+
+## Características del Proyecto
+
+- Sitio institucional multipágina
+- Diseño responsive para desktop, tablet y mobile
+- Navegación entre 5 páginas
+- Estructura semántica HTML5
+- Optimización SEO básica
+- Componentes personalizados sobre Bootstrap
+- Animaciones y efectos visuales
+- Organización modular de estilos mediante SASS
+
+---
+
+## Estructura del Proyecto
+
+```text
 ProyectoFinal/
+│
 ├── index.html
+│
 ├── pages/
 │   ├── nosotros.html
 │   ├── servicios.html
 │   ├── proyectos.html
 │   └── contacto.html
+│
 ├── assets/
-│   ├── css/style.css      ← CSS compilado
-│   ├── scss/              ← Fuentes SASS
-│   ├── js/main.js
-│   └── img/
-└── package.json
+│   ├── css/
+│   │   └── style.css
+│   │
+│   ├── scss/
+│   │   ├── base/
+│   │   ├── components/
+│   │   ├── layout/
+│   │   ├── pages/
+│   │   └── style.scss
+│   │
+│   ├── img/
+│   └── js/
+│       └── main.js
+│
+├── package.json
+└── README.md
 ```
 
-## Tecnologías
+---
 
-- HTML5 semántico
-- SASS (variables, mixins, partials, nesting, @extend)
-- Bootstrap 5.3 (CDN)
-- AOS (animaciones al scroll)
-- JavaScript vanilla
+## Implementación de SASS
 
-## Cómo ver el sitio en local
+El proyecto utiliza una estructura modular basada en partials para facilitar el mantenimiento y la escalabilidad de los estilos.
 
-1. Abrí `index.html` en el navegador, o
-2. Usá Live Server en VS Code / Cursor.
+Se aplicaron:
 
-## Compilar SASS (opcional)
+- Variables
+- Nesting
+- Mixins
+- Partials
+- Extend
+- Media Queries
+
+---
+
+## Instalación Local
+
+Clonar el repositorio:
+
+```bash
+git clone URL_DEL_REPOSITORIO
+```
+
+Ingresar al proyecto:
+
+```bash
+cd ProyectoFinal
+```
+
+Instalar dependencias:
 
 ```bash
 npm install
+```
+
+Compilar SASS:
+
+```bash
 npm run build
 ```
 
-## Deploy
+También puede visualizarse directamente utilizando Live Server en Visual Studio Code.
 
-El sitio es estático. Podés publicarlo en **Netlify** o **Vercel** conectando este repositorio de GitHub.
+---
 
-- **Netlify:** arrastrá la carpeta del proyecto o conectá el repo (sin comando de build).
-- **Vercel:** importá el repo, framework preset **Other**, sin build command.
+## Publicación
+
+El proyecto se encuentra desplegado en Netlify y puede visualizarse desde cualquier dispositivo con acceso a internet.
+
+---
 
 ## Autor
 
-Proyecto final — Luminex Studio
+Carolina G.
+
+Proyecto Final - Desarrollo Web
